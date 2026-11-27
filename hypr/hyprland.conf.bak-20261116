@@ -180,7 +180,7 @@ windowrule = match:class Zotero, match:title Choose Item Template Data Source, f
 
 # See https://wiki.hyprland.org/Configuring/Dwindle-Layout/ for more
 dwindle {
-    pseudotile = true # Master switch for pseudotiling. Enabling is bound to mainMod + P in the keybinds section below
+#    pseudotile = true # Master switch for pseudotiling. Enabling is bound to mainMod + P in the keybinds section below
     preserve_split = true # You probably want this
 }
 
@@ -255,7 +255,7 @@ bind = $mainMod, M, exit,
 bind = $mainMod, E, exec, $fileManager
 bind = $mainMod, Space, togglefloating,
 bind = $mainMod, P, pseudo, # dwindle
-bind = $mainMod, v, togglesplit, # dwindle
+#bind = $mainMod, v, togglesplit, # dwindle
 bind = $mainMod, F2, exec, chromium
 bind = $mainMod, F3, exec, $fileManager
 bind = $mainMod, C, exec, hyprctl dispatch simulatekey Ctrl+C

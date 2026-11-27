@@ -3,6 +3,6 @@ if status is-interactive
 end
 alias ll="ls -lh"
 alias vi="nvim"
-if test (tty) = "dev/tty1"
-	exec hyprland &> /dev/null
-end
+
+# uv
+fish_add_path "/home/xinzhao/.local/bin"
